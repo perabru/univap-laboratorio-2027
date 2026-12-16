@@ -23,5 +23,10 @@
     "arquivo": "Plano_de_Ensino_PDM_UNIVAP_2027.pdf",
     "bytes": 111965,
     "sha256": "73cf30218865cffd7e012a75d12ace9871009e014ad81cc1b34302c16c3d99f2"
+  },
+  {
+    "arquivo": "Plano_de_Ensino_Processamento_de_Sinais_UNIVAP_2027.pdf",
+    "bytes": 137291,
+    "sha256": "50622f05f6fb2204f56e66449cd8550452b6318aafe7a61cf62a0b9f77e6c399"
   }
 ]
